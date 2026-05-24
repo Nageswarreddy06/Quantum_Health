@@ -1,0 +1,14 @@
+{
+  "name": "quantum-medical-docs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "cd Frontend && npm install && cd ../Backend && npm install",
+    "build": "chmod +x build.sh && ./build.sh",
+    "start": "node Backend/index.js",
+    "dev": "concurrently \"cd Backend && npm run dev\" \"cd Frontend && npm run dev\""
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
